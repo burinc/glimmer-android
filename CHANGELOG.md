@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-09
+
+### Changed
+
+- glimmer is pinned to v0.2.1.
+
+## [0.3.1] - 2026-11-12
+
+### Changed
+
+- glimmer is pinned to v0.1.8. It picks up the placement fixes: a widget gained
+  after its siblings is put in slot order, including when a reused container's
+  child changes tag.
+
+### Fixed
+
+- The README's pin instructions now match the v0.3.0 pin, and its `ls-remote`
+  command prints the `^{}` commit line the text tells you to copy.
+
 ## [0.3.0] - 2026-10-17
 
 ### Added
@@ -93,7 +112,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   the turn back to portrait, so the next boot could start turned. It now waits
   and syncs before it kills an emulator it booted.
 
-[Unreleased]: https://github.com/jolt-lang/glimmer-android/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/jolt-lang/glimmer-android/compare/v0.3.2...HEAD
+[0.3.2]: https://github.com/jolt-lang/glimmer-android/compare/v0.3.1...v0.3.2
+[0.3.1]: https://github.com/jolt-lang/glimmer-android/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/jolt-lang/glimmer-android/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/jolt-lang/glimmer-android/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/jolt-lang/glimmer-android/compare/v0.1.0...v0.2.0
